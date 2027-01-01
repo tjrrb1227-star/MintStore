@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-01T11:01:17+09:00",
+  "updatedAt": "2027-01-01T11:24:37+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -8,44 +8,28 @@
       "packageName": "kr.co.lingobattle.app",
       "category": "학습 · 게임",
       "iconEmoji": "🗣️",
-      "color": "#10B981",
-      "versionName": "1.1.0",
-      "versionCode": 4,
+      "color": "#2563EB",
+      "versionName": "1.1.1",
+      "versionCode": 5,
       "summary": "친구와 실시간 영어·일본어 퀴즈 대전 + 말하기 연습 (광고 없음)",
-      "changelog": "v1.1.0 — 듀오링고식 말하기(따라 말하기) 연습 추가, 대전 연결·방 코드 입장 오류 수정, 멀티 브로커 자동 전환과 연결 상태 배너 개선",
+      "changelog": "v1.1.1 — 방장 로비 화면에 친구 입장·준비 완료가 안 뜨던 버그 수정(대전 시작 가능), 실시간 방 상태 시그니처 통합, 앱 아이콘을 로열 블루→인디고 그라데이션 전용 디자인으로 변경",
       "changes": [
         {
-          "type": "feature",
-          "text": "듀오링고식 말하기(따라 말하기) 연습 — 레슨마다 말하기 문제, 관대한 발음 채점, 최대 3번 재도전, 건너뛰기"
-        },
-        {
-          "type": "feature",
-          "text": "프로필 설정에 '말하기 연습' ON/OFF 토글 추가"
-        },
-        {
-          "type": "improve",
-          "text": "마이크 권한은 말하기 버튼을 처음 누를 때만 요청하도록 변경"
-        },
-        {
-          "type": "improve",
-          "text": "실시간 대전 연결 상태 배너 상시 표시 + EMQX → HiveMQ → Mosquitto 멀티 브로커 자동 전환·서버 직접 선택"
-        },
-        {
           "type": "bugfix",
-          "text": "방 코드 입장 오류 수정 — 접속 전 타임아웃으로 튕기던 문제, 공유 문구를 붙여넣으면 방 코드 자동 추출"
-        },
-        {
-          "type": "bugfix",
-          "text": "실시간 대전 패킷이 전혀 전송되지 않던 문제(NetworkOnMainThreadException) 수정 — 전용 송신 스레드·큐 도입"
+          "text": "방장 화면에 친구 입장·준비 완료가 안 뜨던 버그 수정 (대전 시작 가능)"
         },
         {
           "type": "improve",
-          "text": "대전 로비 호스트 하트비트가 같으면 화면을 다시 그리지 않아 깜빡임 제거"
+          "text": "실시간 방 상태 시그니처 통합으로 중복 화면 갱신 방지"
+        },
+        {
+          "type": "improve",
+          "text": "앱 아이콘을 로열 블루→인디고 그라데이션 전용 디자인으로 변경"
         }
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.1.0/LingoBattle-v1.1.0.apk",
-      "sha256": "cc166deb68b2398b9ff04247d8a52f77280d0b57df610e61f6b05f41ead03008",
-      "sizeBytes": 2647816,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.1.1/LingoBattle-v1.1.1.apk",
+      "sha256": "d869fb026014b4ac1df7d75c309893be647f4a4d166fde642464967ff734e1d5",
+      "sizeBytes": 2651629,
       "updatedAt": "2027-01-01"
     },
     {
