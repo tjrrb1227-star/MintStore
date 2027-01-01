@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-01T12:10:09+09:00",
+  "updatedAt": "2027-01-01T12:41:18+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -98,22 +98,18 @@
       "category": "도구 · 스토어",
       "iconEmoji": "🛍️",
       "color": "#E11D48",
-      "versionName": "1.2.0",
-      "versionCode": 5,
+      "versionName": "1.2.1",
+      "versionCode": 6,
       "summary": "우리 앱 전용 스토어 — 새 버전 확인·다운로드·업데이트를 한 곳에서 (광고·결제·추적 없음)",
-      "changelog": "v1.2.0 — 구글 플레이 스토어 스타일 앱 상세 화면(미리보기 이미지 가로 갤러리·확대 보기) 추가, 4개 앱 전용 미리보기 이미지 12장 수록, 웹 스토어 미리보기 가로 스크롤 지원",
+      "changelog": "v1.2.1 — 미리보기 갤러리를 1장씩 스냅되는 스와이프 방식 + 페이지 점(●○○)으로 개선, 전체 화면 확대 뷰어·웹 스토어에서 좌우 손가락 스와이프로 이미지 전환 지원",
       "changes": [
         {
-          "type": "feature",
-          "text": "구글 플레이 스토어 스타일 앱 상세 화면 추가 (미리보기 이미지 가로 갤러리·확대 보기)"
-        },
-        {
-          "type": "feature",
-          "text": "4개 앱 전용 미리보기 이미지 12장 수록 (개인정보 없는 깔끔한 안내 목업)"
+          "type": "improve",
+          "text": "상세 화면 미리보기 갤러리를 1장씩 스냅되는 스와이프 방식 + 페이지 점(●○○)으로 개선"
         },
         {
           "type": "improve",
-          "text": "웹 스토어에서도 앱 미리보기 이미지 가로 스크롤 지원"
+          "text": "전체 화면 확대 뷰어·웹 스토어에서 좌우 손가락 스와이프로 이미지 전환 지원"
         }
       ],
       "screenshots": [
@@ -121,9 +117,9 @@
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/mintstore/2.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/mintstore/3.png"
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/mintstore-v1.2.0/MintStore-v1.2.0.apk",
-      "sha256": "6cbc7d6c045c47e8ff9edc2c21f2c9f2f4491c9cf5fd7dc7c92ec1b25982d566",
-      "sizeBytes": 2588765,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/mintstore-v1.2.1/MintStore-v1.2.1.apk",
+      "sha256": "61b1cf3864f7e751e0e92e1df239ae6115b7f819f7f3d6bd5be83cb089cc5b47",
+      "sizeBytes": 2599097,
       "updatedAt": "2027-01-01"
     }
   ]
