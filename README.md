@@ -12,12 +12,14 @@
 
 | 앱 | 패키지 | 버전 | Release 태그 | APK |
 |---|---|---|---|---|
-| 🛍️ 민트 스토어 | `kr.co.mintstore.app` | v1.1.1 (코드 4) | `mintstore-v1.1.1` | `MintStore-v1.1.1.apk` |
+| 🛍️ 민트 스토어 | `kr.co.mintstore.app` | v1.2.0 (코드 5) | `mintstore-v1.2.0` | `MintStore-v1.2.0.apk` |
 | 🗣️ 링고배틀 | `kr.co.lingobattle.app` | v1.1.1 (코드 5) | `lingobattle-v1.1.1` | `LingoBattle-v1.1.1.apk` |
 | 📻 버즈 무전기 | `kr.co.budswalkie.app` | v1.3.1 (코드 5) | `budswalkie-v1.3.1` | `BudsWalkie-v1.3.1.apk` |
 | 🔇 스마트 무음벨소리 | `kr.co.smartmute.app` | v1.2.1 (코드 4) | `smartmute-v1.2.1` | `SmartMute-v1.2.1.apk` |
 
 > 정확한 최신 버전·해시는 항상 [`apps.json`](./apps.json)이 기준입니다.
+>
+> ✨ **v1.2.0부터**: 민트 스토어 앱에서 앱 카드를 탭하면 플레이 스토어 스타일 **앱 상세 화면**이 열리고, `screenshots`에 등록된 미리보기 이미지를 가로 갤러리·전체 화면 확대로 볼 수 있습니다. 웹 스토어(`index.html`)에서도 앱 카드 안에서 미리보기 이미지를 가로로 넘겨 보거나 클릭해 크게 볼 수 있습니다. (앱별 미리보기 이미지는 `assets/screenshots/<id>/1~3.png` — 540×960)
 
 ## 설치 방법 (친구 폰에서도 바로)
 
@@ -112,7 +114,7 @@
 3. 이 저장소에 Release를 만듭니다:
    - 태그: `<id>-v<versionName>` 예) `lingobattle-v1.2.0`
    - 에셋 파일명: 예) `LingoBattle-v1.2.0.apk`
-4. `apps.json`에서 해당 앱 항목의 `versionName`, `versionCode`, `changelog`, `changes`, `apkUrl`, `sha256`, `sizeBytes`, `updatedAt`을 갱신합니다. 새 앱이면 항목을 추가합니다.
+4. `apps.json`에서 해당 앱 항목의 `versionName`, `versionCode`, `changelog`, `changes`, `apkUrl`, `sha256`, `sizeBytes`, `updatedAt`을 갱신합니다. 새 앱이면 항목을 추가합니다. (미리보기 이미지 URL을 담은 `screenshots` 배열은 버전을 올려도 그대로 두면 됩니다)
 5. `apps.json`이 `main`에 올라가는 즉시 민트 스토어 앱(스토어 탭/업데이트 탭)과 웹 페이지에 반영됩니다.
 6. 확인: `curl -sIL <apkUrl>` → 302/200, `curl -s https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/apps.json` → JSON 파싱.
 
