@@ -13,7 +13,7 @@
 | 앱 | 패키지 | 버전 | Release 태그 | APK |
 |---|---|---|---|---|
 | 🛍️ 민트 스토어 | `kr.co.mintstore.app` | v1.2.1 (코드 6) | `mintstore-v1.2.1` | `MintStore-v1.2.1.apk` |
-| 🧠 브레인배틀 | `kr.co.lingobattle.app` | v2.0.0 (코드 9) | `lingobattle-v2.0.0` | `BrainBattle-v2.0.0.apk` |
+| 🧠 브레인배틀 | `kr.co.lingobattle.app` | v2.1.0 (코드 10) | `lingobattle-v2.1.0` | `BrainBattle-v2.1.0.apk` |
 | 📻 버즈 무전기 | `kr.co.budswalkie.app` | v1.3.1 (코드 5) | `budswalkie-v1.3.1` | `BudsWalkie-v1.3.1.apk` |
 | 🔇 스마트 무음벨소리 | `kr.co.smartmute.app` | v1.2.1 (코드 4) | `smartmute-v1.2.1` | `SmartMute-v1.2.1.apk` |
 
@@ -46,24 +46,36 @@
       "category": "학습 · 게임",
       "iconEmoji": "🧠",
       "color": "#2563EB",
-      "versionName": "2.0.0",
-      "versionCode": 9,
-      "summary": "총 12개 과목(언어 6 + 음악·수학·체스·장기·오목·바둑) 3D 학습 + 실시간 친구 대전 (광고 없음)",
-      "changelog": "v2.0.0 — 앱 이름을 브레인배틀로 바꾸고 음악·수학·체스·장기·오목·바둑 6개 과목 추가(총 12개 과목 942문항). 음악은 직접 합성한 피아노·벨 소리로 듣고 배우고, 체스·장기·오목·바둑은 미니 보드판에 기물·돌을 그려 놓고 보드판을 직접 탭해 답하는 문제도 풀어요. 12개 과목 모두 실시간 친구 대전 가능",
+      "versionName": "2.1.0",
+      "versionCode": 10,
+      "summary": "총 12개 과목(언어 6 + 음악·수학·체스·장기·오목·바둑) 3D 학습 + 1:1 채팅·함께하기 실시간 친구 대전 (광고 없음)",
+      "changelog": "v2.1.0 — 친구와 1:1 인앱 채팅창이 생겼어요. 채팅창의 [🎮 함께하기] 카드로 내 과목과 상대 과목을 골라 보내면, 상대가 [✅ 수락하고 바로 게임!]을 누르는 순간 두 폰에서 바로 대전이 시작돼요. [📇 연락처에서 친구 초대]로 연락처에서 친구 1명을 골라 내 친구 코드를 문자·카톡으로 보낼 수 있어요(주소록 권한 없음·업로드 없음). 앱이 꺼져 있어도 채팅·함께하기 알림이 떠요!",
       "changes": [
-        { "type": "feature", "text": "앱 이름 변경: 링고배틀 → 브레인배틀 (기존 기록·친구 그대로 유지!)" },
-        { "type": "feature", "text": "음악 배우기(실제 소리 합성 재생)·수학 배우기 레슨 추가" },
-        { "type": "feature", "text": "체스·장기·오목·바둑 미니 보드판 학습 & 칸 직접 탭하기(BOARD_TAP) 추가" },
-        { "type": "feature", "text": "총 12개 과목(언어 6 + 두뇌·교양 6) 실시간 친구 대전 확장" }
+        {
+          "type": "feature",
+          "text": "1:1 인앱 실시간 채팅창 추가 (안 읽은 배지·대화 기록 저장)"
+        },
+        {
+          "type": "feature",
+          "text": "채팅창 안에서 [🎮 함께하기] 카드 전송 → [수락] 즉시 두 폰 게임 시작"
+        },
+        {
+          "type": "feature",
+          "text": "연락처에서 1명 골라 내 친구 코드 초대장 보내기 (주소록 권한·업로드 없음)"
+        },
+        {
+          "type": "feature",
+          "text": "채팅·함께하기 카드 백그라운드 헤드업 알림 연동"
+        }
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/1.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/2.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/3.png"
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v2.0.0/BrainBattle-v2.0.0.apk",
-      "sha256": "45cf4e8bcfa95c6e6ca8fed52bc9d479fdfa767c621c971369e8d93bc98db7da",
-      "sizeBytes": 2895273,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v2.1.0/BrainBattle-v2.1.0.apk",
+      "sha256": "6abf2eea7ed337114bce1eb387f61a8963a75ef4ed3c87049c3414727655b8ec",
+      "sizeBytes": 2939977,
       "updatedAt": "2027-01-01"
     }
   ]
