@@ -13,7 +13,7 @@
 | 앱 | 패키지 | 버전 | Release 태그 | APK |
 |---|---|---|---|---|
 | 🛍️ 민트 스토어 | `kr.co.mintstore.app` | v1.2.1 (코드 6) | `mintstore-v1.2.1` | `MintStore-v1.2.1.apk` |
-| 🗣️ 링고배틀 | `kr.co.lingobattle.app` | v1.2.0 (코드 6) | `lingobattle-v1.2.0` | `LingoBattle-v1.2.0.apk` |
+| 🗣️ 링고배틀 | `kr.co.lingobattle.app` | v1.3.0 (코드 7) | `lingobattle-v1.3.0` | `LingoBattle-v1.3.0.apk` |
 | 📻 버즈 무전기 | `kr.co.budswalkie.app` | v1.3.1 (코드 5) | `budswalkie-v1.3.1` | `BudsWalkie-v1.3.1.apk` |
 | 🔇 스마트 무음벨소리 | `kr.co.smartmute.app` | v1.2.1 (코드 4) | `smartmute-v1.2.1` | `SmartMute-v1.2.1.apk` |
 
@@ -45,24 +45,24 @@
       "packageName": "kr.co.lingobattle.app",
       "category": "학습 · 게임",
       "iconEmoji": "🗣️",
-      "color": "#10B981",
-      "versionName": "1.1.0",
-      "versionCode": 4,
+      "color": "#2563EB",
+      "versionName": "1.3.0",
+      "versionCode": 7,
       "summary": "친구와 실시간 영어·일본어 퀴즈 대전 + 말하기 연습 (광고 없음)",
-      "changelog": "v1.1.0 — 말하기 연습 추가, 방 입장 오류 수정 (호환용 텍스트)",
+      "changelog": "v1.3.0 — 앱 안 친구 요청·수락·대전 초대, 대전 후 다시하기·다음 이어서 하기 (호환용 텍스트)",
       "changes": [
-        { "type": "feature", "text": "듀오링고식 말하기(따라 말하기) 연습 추가" },
-        { "type": "bugfix", "text": "방 코드 입장 시 패킷 미전송(NetworkOnMainThreadException) 수정" },
-        { "type": "improve", "text": "실시간 서버 상태 배너·멀티 브로커 자동 전환" }
+        { "type": "feature", "text": "앱 내 실시간 친구 맺기·요청/수락 추가 (내 친구 코드 6자리)" },
+        { "type": "feature", "text": "대전 종료 후 [다시하기]·[다음 이어서 하기](새 문제 묶음) 추가" },
+        { "type": "improve", "text": "코드 입력 힌트 잘림 및 상단 여백 개선" }
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/1.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/2.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/3.png"
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.1.0/LingoBattle-v1.1.0.apk",
-      "sha256": "cc166deb68b2398b9ff04247d8a52f77280d0b57df610e61f6b05f41ead03008",
-      "sizeBytes": 2647816,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.3.0/LingoBattle-v1.3.0.apk",
+      "sha256": "667e7ba305027433dee015cc7c5002de5acddcdeea38f00578cc9b99e235cb26",
+      "sizeBytes": 2740506,
       "updatedAt": "2027-01-01"
     }
   ]
