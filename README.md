@@ -61,8 +61,8 @@
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/3.png"
       ],
       "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.3.0/LingoBattle-v1.3.0.apk",
-      "sha256": "667e7ba305027433dee015cc7c5002de5acddcdeea38f00578cc9b99e235cb26",
-      "sizeBytes": 2740506,
+      "sha256": "6546297571609b366de9eb48d9594c87a485e7c6722426d96a74d69430d90504",
+      "sizeBytes": 2740526,
       "updatedAt": "2027-01-01"
     }
   ]
