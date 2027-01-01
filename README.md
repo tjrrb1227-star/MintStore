@@ -13,7 +13,7 @@
 | 앱 | 패키지 | 버전 | Release 태그 | APK |
 |---|---|---|---|---|
 | 🛍️ 민트 스토어 | `kr.co.mintstore.app` | v1.2.1 (코드 6) | `mintstore-v1.2.1` | `MintStore-v1.2.1.apk` |
-| 🧠 브레인배틀 | `kr.co.lingobattle.app` | v2.1.0 (코드 10) | `lingobattle-v2.1.0` | `BrainBattle-v2.1.0.apk` |
+| 🧠 브레인배틀 | `kr.co.lingobattle.app` | v2.1.1 (코드 11) | `lingobattle-v2.1.1` | `BrainBattle-v2.1.1.apk` |
 | 📻 버즈 무전기 | `kr.co.budswalkie.app` | v1.3.1 (코드 5) | `budswalkie-v1.3.1` | `BudsWalkie-v1.3.1.apk` |
 | 🔇 스마트 무음벨소리 | `kr.co.smartmute.app` | v1.2.1 (코드 4) | `smartmute-v1.2.1` | `SmartMute-v1.2.1.apk` |
 
@@ -31,6 +31,7 @@
 
 - 앱들은 앱 전용 고정 서명키로 서명되어 있어, 새 버전이 나와도 삭제하지 않고 덮어 설치됩니다.
 - GitHub 토큰이나 로그인은 필요 없습니다.
+- 🧠 **브레인배틀 친구 초대 링크**: `https://tjrrb1227-star.github.io/MintStore/invite.html?code=<6자리>&name=<닉네임>` (방 코드가 있으면 `&room=...&hostLang=...&oppLang=...`) — 앱이 없어도 초대 카드에서 무료 설치·코드 복사를 안내하고, 버튼을 누르면 `brainbattle://` 딥링크로 앱이 열립니다. (광고·추적 없음)
 
 ## apps.json 스키마 (`storeVersion: 1`)
 
@@ -46,26 +47,22 @@
       "category": "학습 · 게임",
       "iconEmoji": "🧠",
       "color": "#2563EB",
-      "versionName": "2.1.0",
-      "versionCode": 10,
-      "summary": "총 12개 과목(언어 6 + 음악·수학·체스·장기·오목·바둑) 3D 학습 + 1:1 채팅·함께하기 실시간 친구 대전 (광고 없음)",
-      "changelog": "v2.1.0 — 친구와 1:1 인앱 채팅창이 생겼어요. 채팅창의 [🎮 함께하기] 카드로 내 과목과 상대 과목을 골라 보내면, 상대가 [✅ 수락하고 바로 게임!]을 누르는 순간 두 폰에서 바로 대전이 시작돼요. [📇 연락처에서 친구 초대]로 연락처에서 친구 1명을 골라 내 친구 코드를 문자·카톡으로 보낼 수 있어요(주소록 권한 없음·업로드 없음). 앱이 꺼져 있어도 채팅·함께하기 알림이 떠요!",
+      "versionName": "2.1.1",
+      "versionCode": 11,
+      "summary": "총 12개 과목(언어 6 + 음악·수학·체스·장기·오목·바둑) 3D 학습 + 1:1 채팅·원탭 친구 초대 링크 (광고 없음)",
+      "changelog": "v2.1.1 — [🔗 초대 링크 공유]로 보낸 링크를 누르면 앱에서 [✅ 친구 추가하고 신청 보내기] 한 번으로 친구가 돼요. 앱이 없으면 초대 링크 페이지에서 무료 설치·코드 복사를 할 수 있어요. 연락처 초대와 방 공유 문구에도 초대 링크가 자동으로 들어가요!",
       "changes": [
         {
           "type": "feature",
-          "text": "1:1 인앱 실시간 채팅창 추가 (안 읽은 배지·대화 기록 저장)"
+          "text": "원탭 친구 초대 링크(카톡·문자) 추가 — 링크 누르면 바로 친구 추가!"
         },
         {
           "type": "feature",
-          "text": "채팅창 안에서 [🎮 함께하기] 카드 전송 → [수락] 즉시 두 폰 게임 시작"
+          "text": "초대 링크 웹 랜딩 페이지(앱 미설치 친구 무료 설치·코드 복사 지원)"
         },
         {
-          "type": "feature",
-          "text": "연락처에서 1명 골라 내 친구 코드 초대장 보내기 (주소록 권한·업로드 없음)"
-        },
-        {
-          "type": "feature",
-          "text": "채팅·함께하기 카드 백그라운드 헤드업 알림 연동"
+          "type": "improve",
+          "text": "연락처 초대·방 코드 공유 문구에 초대 링크 자동 포함"
         }
       ],
       "screenshots": [
@@ -73,9 +70,9 @@
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/2.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/3.png"
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v2.1.0/BrainBattle-v2.1.0.apk",
-      "sha256": "6abf2eea7ed337114bce1eb387f61a8963a75ef4ed3c87049c3414727655b8ec",
-      "sizeBytes": 2939977,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v2.1.1/BrainBattle-v2.1.1.apk",
+      "sha256": "078e6ee5f57e4bfb8a652d8385033aeced48d0e1e078777ae83acb2bc52af6ae",
+      "sizeBytes": 2957213,
       "updatedAt": "2027-01-01"
     }
   ]
