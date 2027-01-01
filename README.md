@@ -13,7 +13,7 @@
 | 앱 | 패키지 | 버전 | Release 태그 | APK |
 |---|---|---|---|---|
 | 🛍️ 민트 스토어 | `kr.co.mintstore.app` | v1.2.1 (코드 6) | `mintstore-v1.2.1` | `MintStore-v1.2.1.apk` |
-| 🗣️ 링고배틀 | `kr.co.lingobattle.app` | v1.3.0 (코드 7) | `lingobattle-v1.3.0` | `LingoBattle-v1.3.0.apk` |
+| 🗣️ 링고배틀 | `kr.co.lingobattle.app` | v1.4.0 (코드 8) | `lingobattle-v1.4.0` | `LingoBattle-v1.4.0.apk` |
 | 📻 버즈 무전기 | `kr.co.budswalkie.app` | v1.3.1 (코드 5) | `budswalkie-v1.3.1` | `BudsWalkie-v1.3.1.apk` |
 | 🔇 스마트 무음벨소리 | `kr.co.smartmute.app` | v1.2.1 (코드 4) | `smartmute-v1.2.1` | `SmartMute-v1.2.1.apk` |
 
@@ -46,23 +46,25 @@
       "category": "학습 · 게임",
       "iconEmoji": "🗣️",
       "color": "#2563EB",
-      "versionName": "1.3.0",
-      "versionCode": 7,
-      "summary": "친구와 실시간 영어·일본어 퀴즈 대전 + 말하기 연습 (광고 없음)",
-      "changelog": "v1.3.0 — 앱 안 친구 요청·수락·대전 초대, 대전 후 다시하기·다음 이어서 하기 (호환용 텍스트)",
+      "versionName": "1.4.0",
+      "versionCode": 8,
+      "summary": "친구와 실시간 6개 언어(영·일·중·스·프·독) 퀴즈 대전 + 3D 학습·듣고 문장 만들기 (광고 없음)",
+      "changelog": "v1.4.0 — 백그라운드 헤드업 초대·친구 요청 알림(+[수락]/[거절] 버튼), 듀오링고 스타일 3D UI, 6개 언어 확장 + 전수 한글 발음 100%, 듣고 단어 블록으로 문장 만들기, 피드·순위 탭",
       "changes": [
-        { "type": "feature", "text": "앱 내 실시간 친구 맺기·요청/수락 추가 (내 친구 코드 6자리)" },
-        { "type": "feature", "text": "대전 종료 후 [다시하기]·[다음 이어서 하기](새 문제 묶음) 추가" },
-        { "type": "improve", "text": "코드 입력 힌트 잘림 및 상단 여백 개선" }
+        { "type": "feature", "text": "앱 백그라운드에서도 친구 요청·대전 초대 헤드업 알림 + [수락]/[거절] 버튼" },
+        { "type": "feature", "text": "듀오링고 스타일 3D 입체 학습 경로·진행 바·콤보 배지·피드백 패널 UI 리뉴얼" },
+        { "type": "feature", "text": "6개 언어(영·일·중·스·프·독) 확장 + 전수 한글 발음 100% + 교차 언어 대전" },
+        { "type": "feature", "text": "듣고 단어 블록으로 문장 만들기(LISTEN_BUILD) 문제 유형 추가" },
+        { "type": "improve", "text": "피드·순위 탭 및 레슨 완료·전수 오류 검증 강화" }
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/1.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/2.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/3.png"
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.3.0/LingoBattle-v1.3.0.apk",
-      "sha256": "6546297571609b366de9eb48d9594c87a485e7c6722426d96a74d69430d90504",
-      "sizeBytes": 2740526,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.4.0/LingoBattle-v1.4.0.apk",
+      "sha256": "166756f1871b9e46cb9726a380dfeb633f1b1498d4d760e0ac4517255d84820e",
+      "sizeBytes": 2835858,
       "updatedAt": "2027-01-01"
     }
   ]
