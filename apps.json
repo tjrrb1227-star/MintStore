@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-01T11:28:40+09:00",
+  "updatedAt": "2027-01-01T11:39:32+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -81,21 +81,33 @@
       "name": "민트 스토어",
       "packageName": "kr.co.mintstore.app",
       "category": "도구 · 스토어",
-      "iconEmoji": "🌿",
+      "iconEmoji": "🛍️",
       "color": "#E11D48",
-      "versionName": "1.0.1",
-      "versionCode": 2,
+      "versionName": "1.1.0",
+      "versionCode": 3,
       "summary": "우리 앱 전용 스토어 — 새 버전 확인·다운로드·업데이트를 한 곳에서 (광고·결제·추적 없음)",
-      "changelog": "v1.0.1 — 앱 아이콘을 코랄 로즈→딥 핑크 그라데이션(화이트 쇼핑백+반짝임 별) 전용 디자인으로 변경",
+      "changelog": "v1.1.0 — 스토어 화면 안에서 바로 진행되는 인앱 업데이트 UI(다운로드·검증·설치 진행률 바), 민트 스토어 자체 자동 업데이트(Wi-Fi 백그라운드) ON/OFF, 설치 완료 후 임시 캐시 APK 자동 정리, 상태바·노치 겹침·버전 텍스트 줄바꿈·변경 내역 잘림 수정, 코랄 로즈 톤 UI",
       "changes": [
         {
+          "type": "feature",
+          "text": "스토어 화면 안에서 바로 진행되는 인앱 업데이트 UI (다운로드·검증·설치 진행률 바)"
+        },
+        {
+          "type": "feature",
+          "text": "민트 스토어 자체 자동 업데이트(Wi-Fi 백그라운드) ON/OFF 추가"
+        },
+        {
           "type": "improve",
-          "text": "앱 아이콘을 코랄 로즈 전용 스토어 디자인으로 변경"
+          "text": "설치 완료 후 임시 캐시 APK 자동 정리"
+        },
+        {
+          "type": "improve",
+          "text": "상태바·노치 겹침 수정, 앱 버전 텍스트 한 줄 고정, 변경 내역 카드 전체 너비 표시, 코랄 로즈 톤 UI"
         }
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/mintstore-v1.0.1/MintStore-v1.0.1.apk",
-      "sha256": "618723698ae2a827dd8e7799456fa0db940757e4dccc64b65922a4345a72eabb",
-      "sizeBytes": 2537877,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/mintstore-v1.1.0/MintStore-v1.1.0.apk",
+      "sha256": "23194593d9c3a7385c98522feccef849100a65aecf1ef1b796948d5c60a5080e",
+      "sizeBytes": 2548549,
       "updatedAt": "2027-01-01"
     }
   ]
