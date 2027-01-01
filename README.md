@@ -1,0 +1,114 @@
+# 🌿 민트 스토어 (MintStore) — 공개 배포 저장소
+
+개인용 안드로이드 앱 스토어 **민트 스토어**의 공개 배포 저장소입니다.
+**소스코드는 여기에 없습니다.** 이 저장소에는 앱 카탈로그(`apps.json`), 다운로드 안내 페이지(`index.html`), 그리고 GitHub Releases의 APK 에셋만 있습니다.
+
+- 📱 웹 다운로드 페이지: https://tjrrb1227-star.github.io/MintStore/ (또는 `index.html`을 그대로 열기)
+- 📦 카탈로그(JSON): https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/apps.json
+- 🛠 앱 소스: 비공개 저장소 `tjrrb1227-star/MintStore-App` (앱별 소스 `BudsWalkie`, `LingoBattle`, `SmartMute`도 비공개/별도 보관)
+- 🚫 광고 없음 · 결제 없음 · 추적 없음 · 모든 앱 무료
+
+## 수록 앱
+
+| 앱 | 패키지 | 버전 | Release 태그 | APK |
+|---|---|---|---|---|
+| 🌿 민트 스토어 | `kr.co.mintstore.app` | v1.0.0 (코드 1) | `mintstore-v1.0.0` | `MintStore-v1.0.0.apk` |
+| 🗣️ 링고배틀 | `kr.co.lingobattle.app` | v1.1.0 (코드 4) | `lingobattle-v1.1.0` | `LingoBattle-v1.1.0.apk` |
+| 📻 버즈 무전기 | `kr.co.budswalkie.app` | v1.3.0 (코드 4) | `budswalkie-v1.3.0` | `BudsWalkie-v1.3.0.apk` |
+| 🔇 스마트 무음벨소리 | `kr.co.smartmute.app` | v1.2.0 (코드 3) | `smartmute-v1.2.0` | `SmartMute-v1.2.0.apk` |
+
+> 정확한 최신 버전·해시는 항상 [`apps.json`](./apps.json)이 기준입니다.
+
+## 설치 방법 (친구 폰에서도 바로)
+
+1. 폰 브라우저에서 https://tjrrb1227-star.github.io/MintStore/ 를 열거나, 받고 싶은 앱의 APK 링크를 엽니다.
+2. 내려받은 APK를 열고 **출처를 알 수 없는 앱 설치**를 허용한 뒤 설치합니다.
+3. **민트 스토어** 앱을 설치하면 새 버전 확인·다운로드·업데이트(수동/자동), 스토어 자체 업데이트를 한 곳에서 할 수 있습니다.
+
+- 앱들은 앱 전용 고정 서명키로 서명되어 있어, 새 버전이 나와도 삭제하지 않고 덮어 설치됩니다.
+- GitHub 토큰이나 로그인은 필요 없습니다.
+
+## apps.json 스키마 (`storeVersion: 1`)
+
+```json
+{
+  "storeVersion": 1,
+  "updatedAt": "2027-01-01T11:00:00+09:00",
+  "apps": [
+    {
+      "id": "lingobattle",
+      "name": "링고배틀",
+      "packageName": "kr.co.lingobattle.app",
+      "category": "학습 · 게임",
+      "iconEmoji": "🗣️",
+      "color": "#10B981",
+      "versionName": "1.1.0",
+      "versionCode": 4,
+      "summary": "친구와 실시간 영어·일본어 퀴즈 대전 + 말하기 연습 (광고 없음)",
+      "changelog": "v1.1.0 — 말하기 연습 추가, 방 입장 오류 수정 (호환용 텍스트)",
+      "changes": [
+        { "type": "feature", "text": "듀오링고식 말하기(따라 말하기) 연습 추가" },
+        { "type": "bugfix", "text": "방 코드 입장 시 패킷 미전송(NetworkOnMainThreadException) 수정" },
+        { "type": "improve", "text": "실시간 서버 상태 배너·멀티 브로커 자동 전환" }
+      ],
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.1.0/LingoBattle-v1.1.0.apk",
+      "sha256": "cc166deb68b2398b9ff04247d8a52f77280d0b57df610e61f6b05f41ead03008",
+      "sizeBytes": 2647816,
+      "updatedAt": "2027-01-01"
+    }
+  ]
+}
+```
+
+### 필드 설명
+
+| 필드 | 설명 |
+|---|---|
+| `storeVersion` | 카탈로그 스키마 버전 (현재 `1`) |
+| `updatedAt` | 카탈로그 갱신 시각 (ISO 8601) |
+| `id` | 앱 고유 ID (파일명·태그에 사용, 영문 소문자) |
+| `name` / `packageName` | 표시 이름 / 안드로이드 패키지명 (설치 감지 기준) |
+| `category` / `iconEmoji` / `color` | 카드에 표시할 분류·이모지·배경색(`#RRGGBB`) |
+| `versionName` / `versionCode` | 새 버전. 설치된 앱의 `versionCode`보다 크면 **업데이트 가능**으로 표시 |
+| `summary` | 한 줄 소개 |
+| `changelog` | 전체 변경 내역 텍스트 (호환용, 목록이 없으면 줄바꿈 단위로 표시) |
+| `changes` | **구조화된 변경 내역 배열** — 아래 참고 |
+| `apkUrl` | Release 에셋 직링크 (`https://github.com/tjrrb1227-star/MintStore/releases/download/<태그>/<파일>`) |
+| `sha256` | APK SHA-256 (소문자 hex) — 앱이 다운로드 후 무결성을 검증하며, 다르면 설치를 막습니다 |
+| `sizeBytes` | APK 바이트 크기 |
+| `updatedAt` | 이 버전의 배포 날짜 (`YYYY-MM-DD`) |
+
+### `changes` 배열 (구조화된 변경 내역)
+
+민트 스토어의 **업데이트 탭**과 업데이트 가능한 앱 카드에 배지 칩과 함께 바로 표시됩니다. `changelog` 문자열은 호환용으로 계속 둡니다.
+
+| `type` | 화면 라벨 | 색 |
+|---|---|---|
+| `feature` | ✨ 새 기능 | 에메랄드 |
+| `bugfix` | 🐞 버그 수정 | 주황 |
+| `improve` | ⚡ 개선 | 보라 |
+
+- `text`는 한 줄 요약으로 씁니다 (카드에서는 최대 2줄, 상세 화면에서는 전문).
+- `changes`가 없는 앱은 `changelog`를 줄바꿈(`\n`)으로 나눠 `변경` 라벨로 표시합니다.
+- 알 수 없는 `type`은 `개선`으로 처리되고, 빈 `text`는 무시됩니다.
+
+## 새 버전 올리기 (업데이트 배포)
+
+1. 앱 저장소에서 버전을 올리고 APK를 빌드합니다 (`versionCode`를 반드시 +1).
+2. 같은 앱 서명키로 서명된 APK인지 확인합니다 (`versionCode`·`versionName`·서명 인증서).
+3. 이 저장소에 Release를 만듭니다:
+   - 태그: `<id>-v<versionName>` 예) `lingobattle-v1.2.0`
+   - 에셋 파일명: 예) `LingoBattle-v1.2.0.apk`
+4. `apps.json`에서 해당 앱 항목의 `versionName`, `versionCode`, `changelog`, `changes`, `apkUrl`, `sha256`, `sizeBytes`, `updatedAt`을 갱신합니다. 새 앱이면 항목을 추가합니다.
+5. `apps.json`이 `main`에 올라가는 즉시 민트 스토어 앱(스토어 탭/업데이트 탭)과 웹 페이지에 반영됩니다.
+6. 확인: `curl -sIL <apkUrl>` → 302/200, `curl -s https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/apps.json` → JSON 파싱.
+
+비공개 저장소 `MintStore-App`의 `tools/publish_to_store.py`를 쓰면 3~4번(Release 생성 + 해시 계산 + `apps.json` 갱신 + 검증)을 한 번에 할 수 있습니다.
+
+## 저장소 구조
+
+```
+apps.json      앱 카탈로그 (민트 스토어 앱이 읽는 유일한 데이터)
+index.html     브라우저용 한국어 다운로드 안내 페이지 (apps.json을 읽어 카드 표시)
+README.md      이 문서 (설치 방법·스키마·배포 방법)
+```

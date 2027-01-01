@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>민트 스토어 — 우리 앱 전용 스토어</title>
+<meta name="description" content="광고·결제·추적 없는 개인용 안드로이드 앱 스토어. 앱을 바로 내려받아 설치하세요.">
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f3f8f6; --line: #d9e6e0; --text: #102019; --sub: #5c7169;
+    --primary: #10b981; --primary-text: #0b7a59; --primary-soft: #d7f5ea;
+    --feature-bg: #d7f5ea; --feature-fg: #0b7a59;
+    --bug-bg: #ffe8d2; --bug-fg: #b45309;
+    --imp-bg: #eae8ff; --imp-fg: #5b4bc4;
+    --gold-bg: #fff3dc; --gold-fg: #c2710c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1513; --surface: #18211e; --line: #2a3a34; --text: #ecf5f1; --sub: #93a8a0;
+      --primary: #2ed6ab; --primary-text: #56e6c2; --primary-soft: #123b31;
+      --feature-bg: #123b31; --feature-fg: #56e6c2;
+      --bug-bg: #3d2a14; --bug-fg: #ffb366;
+      --imp-bg: #2a2547; --imp-fg: #b9b0ff;
+      --gold-bg: #3a2e17; --gold-fg: #ffc15e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; line-height: 1.55; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 28px 18px 56px; }
+  header h1 { font-size: 26px; margin: 0 0 4px; }
+  header p { margin: 0; color: var(--sub); font-size: 14px; }
+  .notice { margin: 18px 0 8px; padding: 14px 16px; border-radius: 16px; background: var(--primary-soft); color: var(--primary-text); font-size: 13px; font-weight: 600; }
+  .notice small { display: block; margin-top: 4px; color: var(--sub); font-weight: 400; }
+  h2 { font-size: 16px; margin: 24px 0 10px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 16px; margin-bottom: 12px; }
+  .head { display: flex; align-items: center; gap: 12px; }
+  .icon { width: 50px; height: 50px; border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 24px; flex: 0 0 auto; }
+  .title { flex: 1; min-width: 0; }
+  .name { font-weight: 700; font-size: 17px; }
+  .meta { font-size: 12px; color: var(--sub); }
+  .btn { display: inline-block; text-decoration: none; background: var(--primary); color: #fff; font-weight: 700; font-size: 13px; border-radius: 12px; padding: 10px 14px; white-space: nowrap; }
+  @media (prefers-color-scheme: dark) { .btn { color: #04241c; } }
+  .summary { font-size: 13px; color: var(--sub); margin: 10px 0 4px; }
+  .changelog { font-size: 13px; margin-top: 8px; }
+  .changelog h3 { font-size: 13px; margin: 0 0 6px; color: var(--sub); font-weight: 600; }
+  .row { display: flex; align-items: flex-start; gap: 8px; margin-top: 6px; }
+  .chip { flex: 0 0 auto; min-width: 78px; text-align: center; font-size: 11px; font-weight: 700; padding: 3px 7px; border-radius: 8px; white-space: nowrap; }
+  .chip.feature { background: var(--feature-bg); color: var(--feature-fg); }
+  .chip.bugfix { background: var(--bug-bg); color: var(--bug-fg); }
+  .chip.improve { background: var(--imp-bg); color: var(--imp-fg); }
+  .chip.change { background: var(--line); color: var(--sub); }
+  .row .txt { font-size: 13px; }
+  .hash { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; color: var(--sub); word-break: break-all; margin-top: 8px; }
+  .steps { font-size: 13px; color: var(--sub); padding-left: 20px; margin: 8px 0 0; }
+  footer { margin-top: 28px; font-size: 12px; color: var(--sub); }
+  footer a { color: var(--primary-text); }
+  .loading { color: var(--sub); font-size: 14px; padding: 24px 0; }
+  .err { color: var(--bug-fg); background: var(--bug-bg); border-radius: 14px; padding: 14px 16px; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🌿 민트 스토어</h1>
+    <p>광고·결제·추적 없음 · 우리 앱 전용 안드로이드 스토어</p>
+  </header>
+
+  <div class="notice">
+    📲 민트 스토어 앱을 설치하면 새 버전 확인·다운로드·업데이트를 한 곳에서 할 수 있어요.
+    <small>아래에서 APK를 눌러 내려받고, 안드로이드 폰에서 열어 설치하세요. "출처를 알 수 없는 앱 설치"를 허용해야 합니다.</small>
+  </div>
+
+  <h2>앱 목록</h2>
+  <div id="list"><div class="loading">앱 목록을 불러오는 중…</div></div>
+
+  <h2>설치 방법</h2>
+  <ol class="steps">
+    <li>받고 싶은 앱의 <b>APK 내려받기</b>를 누릅니다.</li>
+    <li>내려받은 파일을 열고, 안내가 나오면 <b>출처를 알 수 없는 앱 설치</b>를 허용한 뒤 <b>설치</b>를 누릅니다.</li>
+    <li>이미 예전 버전이 설치돼 있으면 삭제하지 않고 그대로 덮어 설치됩니다.</li>
+  </ol>
+
+  <footer>
+    카탈로그: <a href="./apps.json">apps.json</a> ·
+    <a href="https://github.com/tjrrb1227-star/MintStore">GitHub</a><br>
+    모든 앱은 무료이며 광고·결제·추적 기능이 없습니다.
+  </footer>
+</div>
+
+<script>
+(function () {
+  var TYPE_LABEL = { feature: "✨ 새 기능", bugfix: "🐞 버그 수정", improve: "⚡ 개선", change: "• 변경" };
+  var list = document.getElementById("list");
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined && text !== null) e.textContent = text;
+    return e;
+  }
+
+  function formatSize(bytes) {
+    if (!bytes) return "";
+    if (bytes >= 1048576) return (bytes / 1048576).toFixed(2) + " MB";
+    return Math.round(bytes / 1024) + " KB";
+  }
+
+  function normalizeChanges(app) {
+    var out = [];
+    if (Array.isArray(app.changes) && app.changes.length) {
+      app.changes.forEach(function (c) {
+        if (!c || !c.text) return;
+        var t = String(c.type || "improve").toLowerCase();
+        if (t === "feat" || t === "new") t = "feature";
+        if (t === "bug" || t === "fix") t = "bugfix";
+        if (t === "improvement" || t === "enhance") t = "improve";
+        if (["feature", "bugfix", "improve"].indexOf(t) < 0) t = "change";
+        out.push({ type: t, text: String(c.text) });
+      });
+      if (out.length) return out;
+    }
+    if (app.changelog) {
+      String(app.changelog).split(/\r?\n/).forEach(function (line) {
+        line = line.trim();
+        if (line) out.push({ type: "change", text: line });
+      });
+    }
+    return out;
+  }
+
+  function render(apps) {
+    list.textContent = "";
+    if (!apps.length) {
+      list.appendChild(el("div", "loading", "등록된 앱이 없어요."));
+      return;
+    }
+    apps.forEach(function (app) {
+      var card = el("div", "card");
+      var head = el("div", "head");
+      var icon = el("div", "icon", app.iconEmoji || "📦");
+      icon.style.background = /^#[0-9a-fA-F]{6}$/.test(app.color || "") ? app.color : "#10B981";
+      var title = el("div", "title");
+      title.appendChild(el("div", "name", app.name + " · v" + app.versionName));
+      title.appendChild(el("div", "meta", [app.category, formatSize(app.sizeBytes), "업데이트 " + (app.updatedAt || "")].filter(Boolean).join(" · ")));
+      var a = el("a", "btn", app.apkUrl && String(app.apkUrl).indexOf("kr.co.mintstore.app") >= 0 ? "민트 스토어 받기" : "APK 내려받기");
+      a.href = app.apkUrl;
+      a.rel = "noopener";
+      head.appendChild(icon);
+      head.appendChild(title);
+      head.appendChild(a);
+      card.appendChild(head);
+      if (app.summary) card.appendChild(el("div", "summary", app.summary));
+
+      var changes = normalizeChanges(app);
+      if (changes.length) {
+        var box = el("div", "changelog");
+        box.appendChild(el("h3", null, "🆕 v" + app.versionName + " 변경 내역"));
+        changes.forEach(function (c) {
+          var row = el("div", "row");
+          row.appendChild(el("span", "chip " + c.type, TYPE_LABEL[c.type] || TYPE_LABEL.change));
+          row.appendChild(el("span", "txt", c.text));
+          box.appendChild(row);
+        });
+        card.appendChild(box);
+      }
+      if (app.sha256) card.appendChild(el("div", "hash", "SHA-256 " + app.sha256));
+      list.appendChild(card);
+    });
+  }
+
+  fetch("apps.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (data) {
+      var apps = Array.isArray(data.apps) ? data.apps.slice() : [];
+      apps.sort(function (x, y) {
+        var xs = x.packageName === "kr.co.mintstore.app" ? 0 : 1;
+        var ys = y.packageName === "kr.co.mintstore.app" ? 0 : 1;
+        return xs - ys;
+      });
+      render(apps);
+    })
+    .catch(function (e) {
+      list.textContent = "";
+      list.appendChild(el("div", "err", "앱 목록을 불러오지 못했어요 (" + e.message + "). 잠시 후 새로고침하거나 GitHub Releases에서 직접 내려받으세요."));
+    });
+})();
+</script>
+</body>
+</html>
