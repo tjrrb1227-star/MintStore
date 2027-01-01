@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-01T12:41:18+09:00",
+  "updatedAt": "2027-01-01T12:55:40+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -9,22 +9,26 @@
       "category": "학습 · 게임",
       "iconEmoji": "🗣️",
       "color": "#2563EB",
-      "versionName": "1.2.0",
-      "versionCode": 6,
+      "versionName": "1.3.0",
+      "versionCode": 7,
       "summary": "친구와 실시간 영어·일본어 퀴즈 대전 + 말하기 연습 (광고 없음)",
-      "changelog": "v1.2.0 — 일본어 한자 요미(히라가나)·로마자·한글 발음 표기와 영어 한글 발음 표기 추가, 프로필→설정에 발음 표기 ON/OFF 스위치 추가",
+      "changelog": "v1.3.0 — 앱 안에서 친구 요청·수락 후 바로 [대전 초대] → 상대 [수락하고 입장]으로 대전 시작 (내 친구 코드 6자리), 대전 후 [다시하기]·[다음 이어서 하기] 연속 대전, 레슨 [다음 레슨 이어서 하기], 코드 입력 힌트·상단 여백 개선",
       "changes": [
         {
           "type": "feature",
-          "text": "일본어 한자 요미(히라가나)·로마자·한글 발음 표기 추가"
+          "text": "앱 내 실시간 친구 맺기·요청/수락 추가 (내 친구 코드 6자리)"
         },
         {
           "type": "feature",
-          "text": "영어 학습·대전에 한글 발음 표기 추가"
+          "text": "카톡 공유 없이 앱 내 [대전 초대] → 상대 [수락] 시 두 폰 자동 입장"
         },
         {
           "type": "feature",
-          "text": "프로필→설정에 발음 표기 ON/OFF 스위치 추가"
+          "text": "대전 종료 후 [다시하기]·[다음 이어서 하기](새 문제 묶음) 추가"
+        },
+        {
+          "type": "improve",
+          "text": "코드 입력 힌트 잘림 및 상단 여백 개선"
         }
       ],
       "screenshots": [
@@ -32,9 +36,9 @@
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/2.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/3.png"
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.2.0/LingoBattle-v1.2.0.apk",
-      "sha256": "55236d34c374f277e1ca6158b306f45a211ade5f953296aeea8462910ae4933d",
-      "sizeBytes": 2687362,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.3.0/LingoBattle-v1.3.0.apk",
+      "sha256": "667e7ba305027433dee015cc7c5002de5acddcdeea38f00578cc9b99e235cb26",
+      "sizeBytes": 2740506,
       "updatedAt": "2027-01-01"
     },
     {
