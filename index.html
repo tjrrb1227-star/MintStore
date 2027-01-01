@@ -142,7 +142,7 @@
       var title = el("div", "title");
       title.appendChild(el("div", "name", app.name + " · v" + app.versionName));
       title.appendChild(el("div", "meta", [app.category, formatSize(app.sizeBytes), "업데이트 " + (app.updatedAt || "")].filter(Boolean).join(" · ")));
-      var a = el("a", "btn", app.apkUrl && String(app.apkUrl).indexOf("kr.co.mintstore.app") >= 0 ? "민트 스토어 받기" : "APK 내려받기");
+      var a = el("a", "btn", app.packageName === "kr.co.mintstore.app" ? "민트 스토어 받기" : "APK 내려받기");
       a.href = app.apkUrl;
       a.rel = "noopener";
       head.appendChild(icon);
