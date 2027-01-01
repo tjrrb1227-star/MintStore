@@ -12,7 +12,7 @@
 
 | 앱 | 패키지 | 버전 | Release 태그 | APK |
 |---|---|---|---|---|
-| 🌿 민트 스토어 | `kr.co.mintstore.app` | v1.0.1 (코드 2) | `mintstore-v1.0.1` | `MintStore-v1.0.1.apk` |
+| 🛍️ 민트 스토어 | `kr.co.mintstore.app` | v1.1.0 (코드 3) | `mintstore-v1.1.0` | `MintStore-v1.1.0.apk` |
 | 🗣️ 링고배틀 | `kr.co.lingobattle.app` | v1.1.1 (코드 5) | `lingobattle-v1.1.1` | `LingoBattle-v1.1.1.apk` |
 | 📻 버즈 무전기 | `kr.co.budswalkie.app` | v1.3.1 (코드 5) | `budswalkie-v1.3.1` | `BudsWalkie-v1.3.1.apk` |
 | 🔇 스마트 무음벨소리 | `kr.co.smartmute.app` | v1.2.1 (코드 4) | `smartmute-v1.2.1` | `SmartMute-v1.2.1.apk` |
