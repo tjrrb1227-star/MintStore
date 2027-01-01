@@ -5,7 +5,7 @@
 
 - 📱 웹 다운로드 페이지: https://tjrrb1227-star.github.io/MintStore/ (또는 `index.html`을 그대로 열기)
 - 📦 카탈로그(JSON): https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/apps.json
-- 🛠 앱 소스: 비공개 저장소 `tjrrb1227-star/MintStore-App` (앱별 소스 `BudsWalkie`, `LingoBattle`, `SmartMute`도 비공개/별도 보관)
+- 🛠 앱 소스: 비공개 저장소 `tjrrb1227-star/MintStore-App` (앱별 소스 `BudsWalkie`, `LingoBattle`, `CarLinkMirror`, `SmartMute`도 비공개/별도 보관)
 - 🚫 광고 없음 · 결제 없음 · 추적 없음 · 모든 앱 무료
 
 ## 수록 앱
@@ -16,6 +16,7 @@
 | 🧠 브레인배틀 | `kr.co.lingobattle.app` | v2.1.1 (코드 11) | `lingobattle-v2.1.1` | `BrainBattle-v2.1.1.apk` |
 | 📻 버즈 무전기 | `kr.co.budswalkie.app` | v1.3.1 (코드 5) | `budswalkie-v1.3.1` | `BudsWalkie-v1.3.1.apk` |
 | 🔇 스마트 무음벨소리 | `kr.co.smartmute.app` | v1.2.1 (코드 4) | `smartmute-v1.2.1` | `SmartMute-v1.2.1.apk` |
+| 📡 카링크 미러 | `kr.co.carlink.app` | v1.0.0 (코드 1) | `carlink-v1.0.0` | `CarLinkMirror-v1.0.0.apk` |
 
 > 정확한 최신 버전·해시는 항상 [`apps.json`](./apps.json)이 기준입니다.
 >
