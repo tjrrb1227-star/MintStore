@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-02T02:41:36+09:00",
+  "updatedAt": "2027-01-02T03:07:13+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -129,34 +129,34 @@
       "category": "자동차 · 유틸리티",
       "iconEmoji": "📡",
       "color": "#0F172A",
-      "versionName": "1.0.0",
-      "versionCode": 1,
+      "versionName": "1.0.1",
+      "versionCode": 2,
       "summary": "두 폰 무선 화면 미러링으로 만드는 카플레이 스타일 모니터 — 모니터(수신기) ↔ 보내기(송신기) 모드 (광고·결제 없음)",
-      "changelog": "v1.0.0 — 첫 출시: 거치대 폰은 [📺 모니터 모드](가로 전체화면·왼쪽 Dock 시계/배터리/FPS/지연·화면 맞춤/가득·⏮⏯⏭ 음악 제어·IP·4자리 PIN), 주 폰은 [📲 보내기 모드](자동 발견·PIN 인증·MediaProjection 화면 전송·화질 3단 ⚡🚗💎·상단 알림 [⏹ 미러링 중지]). 같은 Wi-Fi/모바일 핫스팟에서 두 폰끼리만 직접 통신(데이터 0원)!",
+      "changelog": "v1.0.1 — 연결 직후 강제 종료 크래시 수정(소켓 쓰기를 전용 송신 스레드로 분리)·Android 14+ 단일 앱 공유 안정화·모니터 모드 세로/가로 반응형 화면과 🔄 회전 버튼 추가·기기 안 전용 오류 진단(CrashGuard)",
       "changes": [
         {
-          "type": "feature",
-          "text": "📺 모니터 모드(수신기): 가로 전체화면 뷰어 + 왼쪽 Dock(시각·배터리·연결 상태·FPS/지연·화면 맞춤/가득·⏮⏯⏭ 음악 제어·연결 끊기)"
+          "type": "bugfix",
+          "text": "📡 다른 폰에 연결한 직후 앱이 강제 종료되던 문제 수정 — 연결 유지 신호(PING)와 음악 제어 버튼이 UI 메인 스레드에서 소켓에 직접 쓰던 것을 전용 송신 스레드(carlink-srv-tx) 큐로 완전히 분리"
+        },
+        {
+          "type": "bugfix",
+          "text": "Android 14+ '앱 하나 공유'(단일 앱 캡처) 대응 — 캡처 영역 크기 변경(onCapturedContentResize)·가려짐 상태를 처리하고, 행 간격(rowStride)이 어긋날 때도 안전하게 변환해 끊김·종료를 방지"
+        },
+        {
+          "type": "bugfix",
+          "text": "자동 검색 스레드 동시 접근 충돌 방지, 로컬 IP 조회를 백그라운드로 옮겨 화면 멈칫·예외로 튕기던 문제 수정"
         },
         {
           "type": "feature",
-          "text": "📲 보내기 모드(송신기): 같은 Wi-Fi/핫스팟 모니터 자동 검색(UDP 8990) + IP 직접 입력 + 4자리 PIN 인증"
+          "text": "📺 모니터 모드 세로(Portrait) 화면 지원 — 세로에서는 하단 슬림 가로 바(상태 1줄 + 컨트롤 1줄), 가로에서는 왼쪽 세로 Dock 으로 자동 전환"
         },
         {
           "type": "feature",
-          "text": "MediaProjection·VirtualDisplay·ImageReader 실시간 화면 전송 — 내비·음악 앱으로 전환해도 계속되는 포그라운드 서비스 + 알림 [⏹ 미러링 중지]"
+          "text": "🔄 가로/세로 회전 버튼 추가 — 자동 회전 → 가로 고정 → 세로 고정 순환(설정 저장), 회전해도 연결 유지"
         },
         {
           "type": "feature",
-          "text": "화질 프리셋 3단(⚡ 부드럽게 · 🚗 균형 · 💎 선명하게) + 최신 프레임 우선 전송으로 지연 최소화"
-        },
-        {
-          "type": "feature",
-          "text": "모니터 Dock 의 ⏮ ⏯ ⏭ 버튼으로 송신 폰 음악 제어(미디어 키)"
-        },
-        {
-          "type": "improve",
-          "text": "외부 서버 없이 두 폰끼리만 직접 통신 · 데이터 0원 · 광고·결제·추적 없음 · 최소 권한 7개"
+          "text": "오류 진단 안전망 CrashGuard — 오류 내역을 기기 안에만 저장하고 홈 상단 [🔍 오류 내역 보기] 배너로 확인·캡처"
         }
       ],
       "screenshots": [
@@ -164,9 +164,9 @@
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/carlink/2.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/carlink/3.png"
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/carlink-v1.0.0/CarLinkMirror-v1.0.0.apk",
-      "sha256": "302d7043a5cf3940a72b4a51d34a7e12324bdbbdcf39d60b67199056d3912208",
-      "sizeBytes": 2548249,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/carlink-v1.0.1/CarLinkMirror-v1.0.1.apk",
+      "sha256": "3f80ee1d4e08388315501b593f52efcfca88002e803460c064cf4ace2d790a6c",
+      "sizeBytes": 2575069,
       "updatedAt": "2027-01-02"
     }
   ]
