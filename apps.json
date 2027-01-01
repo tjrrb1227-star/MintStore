@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-01T19:20:25+09:00",
+  "updatedAt": "2027-01-02T02:41:36+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -121,6 +121,53 @@
       "sha256": "61b1cf3864f7e751e0e92e1df239ae6115b7f819f7f3d6bd5be83cb089cc5b47",
       "sizeBytes": 2599097,
       "updatedAt": "2027-01-01"
+    },
+    {
+      "id": "carlink",
+      "name": "카링크 미러",
+      "packageName": "kr.co.carlink.app",
+      "category": "자동차 · 유틸리티",
+      "iconEmoji": "📡",
+      "color": "#0F172A",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "summary": "두 폰 무선 화면 미러링으로 만드는 카플레이 스타일 모니터 — 모니터(수신기) ↔ 보내기(송신기) 모드 (광고·결제 없음)",
+      "changelog": "v1.0.0 — 첫 출시: 거치대 폰은 [📺 모니터 모드](가로 전체화면·왼쪽 Dock 시계/배터리/FPS/지연·화면 맞춤/가득·⏮⏯⏭ 음악 제어·IP·4자리 PIN), 주 폰은 [📲 보내기 모드](자동 발견·PIN 인증·MediaProjection 화면 전송·화질 3단 ⚡🚗💎·상단 알림 [⏹ 미러링 중지]). 같은 Wi-Fi/모바일 핫스팟에서 두 폰끼리만 직접 통신(데이터 0원)!",
+      "changes": [
+        {
+          "type": "feature",
+          "text": "📺 모니터 모드(수신기): 가로 전체화면 뷰어 + 왼쪽 Dock(시각·배터리·연결 상태·FPS/지연·화면 맞춤/가득·⏮⏯⏭ 음악 제어·연결 끊기)"
+        },
+        {
+          "type": "feature",
+          "text": "📲 보내기 모드(송신기): 같은 Wi-Fi/핫스팟 모니터 자동 검색(UDP 8990) + IP 직접 입력 + 4자리 PIN 인증"
+        },
+        {
+          "type": "feature",
+          "text": "MediaProjection·VirtualDisplay·ImageReader 실시간 화면 전송 — 내비·음악 앱으로 전환해도 계속되는 포그라운드 서비스 + 알림 [⏹ 미러링 중지]"
+        },
+        {
+          "type": "feature",
+          "text": "화질 프리셋 3단(⚡ 부드럽게 · 🚗 균형 · 💎 선명하게) + 최신 프레임 우선 전송으로 지연 최소화"
+        },
+        {
+          "type": "feature",
+          "text": "모니터 Dock 의 ⏮ ⏯ ⏭ 버튼으로 송신 폰 음악 제어(미디어 키)"
+        },
+        {
+          "type": "improve",
+          "text": "외부 서버 없이 두 폰끼리만 직접 통신 · 데이터 0원 · 광고·결제·추적 없음 · 최소 권한 7개"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/carlink/1.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/carlink/2.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/carlink/3.png"
+      ],
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/carlink-v1.0.0/CarLinkMirror-v1.0.0.apk",
+      "sha256": "302d7043a5cf3940a72b4a51d34a7e12324bdbbdcf39d60b67199056d3912208",
+      "sizeBytes": 2548249,
+      "updatedAt": "2027-01-02"
     }
   ]
 }
