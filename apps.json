@@ -27,6 +27,11 @@
           "text": "앱 아이콘을 로열 블루→인디고 그라데이션 전용 디자인으로 변경"
         }
       ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/1.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/2.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/3.png"
+      ],
       "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.1.1/LingoBattle-v1.1.1.apk",
       "sha256": "d869fb026014b4ac1df7d75c309893be647f4a4d166fde642464967ff734e1d5",
       "sizeBytes": 2651629,
@@ -49,6 +54,11 @@
           "text": "앱 아이콘을 선셋 오렌지 전용 무전 디자인으로 변경"
         }
       ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/budswalkie/1.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/budswalkie/2.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/budswalkie/3.png"
+      ],
       "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/budswalkie-v1.3.1/BudsWalkie-v1.3.1.apk",
       "sha256": "c72bcb254f96f8dc5aecb387097b628f5adc3ccd468f60928918985a619ea39c",
       "sizeBytes": 2583769,
@@ -70,6 +80,11 @@
           "type": "improve",
           "text": "앱 아이콘을 딥 퍼플 전용 디자인으로 변경"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/smartmute/1.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/smartmute/2.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/smartmute/3.png"
       ],
       "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/smartmute-v1.2.1/SmartMute-v1.2.1.apk",
       "sha256": "952df003f102b33b329ac4cc4d8c63d20018fac3b07ee83307dac59d969ac0a0",
@@ -96,6 +111,11 @@
           "type": "feature",
           "text": "민트 스토어 전체 공유하기 버튼 추가"
         }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/mintstore/1.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/mintstore/2.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/mintstore/3.png"
       ],
       "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/mintstore-v1.1.1/MintStore-v1.1.1.apk",
       "sha256": "ab365920de21a6aab213f10c7199af3ea004381c09908f172a71f04a0df8557e",

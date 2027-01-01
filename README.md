@@ -51,6 +51,11 @@
         { "type": "bugfix", "text": "방 코드 입장 시 패킷 미전송(NetworkOnMainThreadException) 수정" },
         { "type": "improve", "text": "실시간 서버 상태 배너·멀티 브로커 자동 전환" }
       ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/1.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/2.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/3.png"
+      ],
       "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.1.0/LingoBattle-v1.1.0.apk",
       "sha256": "cc166deb68b2398b9ff04247d8a52f77280d0b57df610e61f6b05f41ead03008",
       "sizeBytes": 2647816,
@@ -73,6 +78,7 @@
 | `summary` | 한 줄 소개 |
 | `changelog` | 전체 변경 내역 텍스트 (호환용, 목록이 없으면 줄바꿈 단위로 표시) |
 | `changes` | **구조화된 변경 내역 배열** — 아래 참고 |
+| `screenshots` | **미리보기 이미지 URL 배열** (선택) — 앱 상세 화면의 가로 갤러리와 웹 스토어 미리보기에 표시. 비어 있거나 없어도 앱은 정상 동작합니다 |
 | `apkUrl` | Release 에셋 직링크 (`https://github.com/tjrrb1227-star/MintStore/releases/download/<태그>/<파일>`) |
 | `sha256` | APK SHA-256 (소문자 hex) — 앱이 다운로드 후 무결성을 검증하며, 다르면 설치를 막습니다 |
 | `sizeBytes` | APK 바이트 크기 |
@@ -92,6 +98,13 @@
 - `changes`가 없는 앱은 `changelog`를 줄바꿈(`\n`)으로 나눠 `변경` 라벨로 표시합니다.
 - 알 수 없는 `type`은 `개선`으로 처리되고, 빈 `text`는 무시됩니다.
 
+### `screenshots` 배열 (앱 미리보기 이미지)
+
+- 각 앱 전용 미리보기 이미지는 `assets/screenshots/<id>/1.png` ~ `3.png` (**540×960 PNG**)에 두고, `apps.json`에는 그 raw URL을 배열로 넣습니다.
+- **민트 스토어 v1.2.0+** 앱 상세 화면에서 가로 스와이프 갤러리(탭하면 전체 화면 확대)로 보여 주고, **웹 스토어(index.html)** 에서는 앱 카드 안 가로 스크롤 미리보기(클릭하면 라이트박스)로 보여 줍니다.
+- 개인정보(친구 닉네임·이메일·실제 방 코드 등)가 찍힌 실사용 스크린샷은 절대 올리지 않습니다. 앱 시그니처 컬러에 맞춘 안내 목업만 사용합니다.
+- `tools/publish_to_store.py`로 새 버전을 게시해도 기존 `screenshots` 필드는 그대로 보존됩니다.
+
 ## 새 버전 올리기 (업데이트 배포)
 
 1. 앱 저장소에서 버전을 올리고 APK를 빌드합니다 (`versionCode`를 반드시 +1).
@@ -108,7 +121,8 @@
 ## 저장소 구조
 
 ```
-apps.json      앱 카탈로그 (민트 스토어 앱이 읽는 유일한 데이터)
-index.html     브라우저용 한국어 다운로드 안내 페이지 (apps.json을 읽어 카드 표시)
-README.md      이 문서 (설치 방법·스키마·배포 방법)
+apps.json                    앱 카탈로그 (민트 스토어 앱이 읽는 유일한 데이터)
+index.html                   브라우저용 한국어 다운로드 안내 페이지 (apps.json을 읽어 카드 표시)
+assets/screenshots/<id>/     앱별 미리보기 이미지 1.png~3.png (540×960)
+README.md                    이 문서 (설치 방법·스키마·배포 방법)
 ```

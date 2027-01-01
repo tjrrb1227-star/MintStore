@@ -51,6 +51,19 @@
   .chip.change { background: var(--line); color: var(--sub); }
   .row .txt { font-size: 13px; }
   .hash { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; color: var(--sub); word-break: break-all; margin-top: 8px; }
+  .shots-wrap { margin-top: 12px; }
+  .shots-title { font-size: 12px; color: var(--sub); font-weight: 600; margin: 0 0 6px; }
+  .shots { display: flex; gap: 10px; overflow-x: auto; padding: 2px 2px 8px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; }
+  .shot { flex: 0 0 auto; width: 126px; height: 224px; border-radius: 14px; border: 1px solid var(--line); background: var(--line); cursor: zoom-in; scroll-snap-align: start; display: block; }
+  .shot:active { transform: scale(0.98); }
+  .lightbox { position: fixed; inset: 0; z-index: 1000; background: rgba(6, 12, 10, 0.92); display: none; align-items: center; justify-content: center; flex-direction: column; padding: 16px; }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: min(92vw, 460px); max-height: 82vh; border-radius: 16px; box-shadow: 0 12px 48px rgba(0,0,0,.5); display: block; }
+  .lightbox .lb-cap { color: #e8f3ee; font-size: 13px; margin-top: 10px; text-align: center; }
+  .lightbox .lb-close { position: absolute; top: 14px; right: 14px; width: 42px; height: 42px; border-radius: 50%; border: 0; background: rgba(255,255,255,.16); color: #fff; font-size: 20px; cursor: pointer; }
+  .lightbox .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(255,255,255,.16); color: #fff; font-size: 22px; cursor: pointer; }
+  .lightbox .lb-prev { left: 12px; }
+  .lightbox .lb-next { right: 12px; }
   .steps { font-size: 13px; color: var(--sub); padding-left: 20px; margin: 8px 0 0; }
   footer { margin-top: 28px; font-size: 12px; color: var(--sub); }
   footer a { color: var(--primary-text); }
@@ -87,10 +100,55 @@
   </footer>
 </div>
 
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="미리보기 이미지 크게 보기">
+  <button class="lb-close" id="lbClose" aria-label="닫기">✕</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="이전 이미지">‹</button>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="다음 이미지">›</button>
+</div>
+
 <script>
 (function () {
   var TYPE_LABEL = { feature: "✨ 새 기능", bugfix: "🐞 버그 수정", improve: "⚡ 개선", change: "• 변경" };
   var list = document.getElementById("list");
+
+  // ---- 미리보기 이미지 크게 보기 (라이트박스)
+  var lb = document.getElementById("lightbox");
+  var lbImg = document.getElementById("lbImg");
+  var lbCap = document.getElementById("lbCap");
+  var lbShots = [], lbIdx = 0, lbName = "";
+  function showLightbox() {
+    if (!lbShots.length) return;
+    lbImg.src = lbShots[lbIdx];
+    lbImg.alt = lbName + " 미리보기 " + (lbIdx + 1);
+    lbCap.textContent = lbName + " · " + (lbIdx + 1) + " / " + lbShots.length;
+  }
+  function openLightbox(name, shots, idx) {
+    lbName = name; lbShots = shots; lbIdx = idx;
+    showLightbox();
+    lb.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+  function closeLightbox() {
+    lb.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+  function stepLightbox(d) {
+    if (!lbShots.length) return;
+    lbIdx = (lbIdx + d + lbShots.length) % lbShots.length;
+    showLightbox();
+  }
+  document.getElementById("lbClose").addEventListener("click", closeLightbox);
+  document.getElementById("lbPrev").addEventListener("click", function (e) { e.stopPropagation(); stepLightbox(-1); });
+  document.getElementById("lbNext").addEventListener("click", function (e) { e.stopPropagation(); stepLightbox(1); });
+  lb.addEventListener("click", function (e) { if (e.target === lb) closeLightbox(); });
+  document.addEventListener("keydown", function (e) {
+    if (!lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    else if (e.key === "ArrowLeft") stepLightbox(-1);
+    else if (e.key === "ArrowRight") stepLightbox(1);
+  });
 
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -150,6 +208,26 @@
       head.appendChild(a);
       card.appendChild(head);
       if (app.summary) card.appendChild(el("div", "summary", app.summary));
+
+      var shots = Array.isArray(app.screenshots) ? app.screenshots.filter(function (u) {
+        return typeof u === "string" && /^https?:\/\//.test(u);
+      }) : [];
+      if (shots.length) {
+        var sw = el("div", "shots-wrap");
+        sw.appendChild(el("div", "shots-title", "📱 미리보기 " + shots.length + "장 · 옆으로 넘겨 보세요"));
+        var strip = el("div", "shots");
+        shots.forEach(function (url, idx) {
+          var img = el("img", "shot");
+          img.src = url;
+          img.alt = app.name + " 미리보기 " + (idx + 1);
+          img.loading = "lazy";
+          img.addEventListener("click", function () { openLightbox(app.name, shots, idx); });
+          img.addEventListener("error", function () { img.style.display = "none"; });
+          strip.appendChild(img);
+        });
+        sw.appendChild(strip);
+        card.appendChild(sw);
+      }
 
       var changes = normalizeChanges(app);
       if (changes.length) {
