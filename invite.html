@@ -258,9 +258,10 @@
 
   function toIntent(uri) {
     var rest = uri.substring('brainbattle://'.length);
+    var fb = window.location.href.split('#')[0] + '#open-failed';
     return 'intent://' + rest
       + '#Intent;scheme=brainbattle;package=kr.co.lingobattle.app;S.browser_fallback_url='
-      + encodeURIComponent(window.location.href) + ';end';
+      + encodeURIComponent(fb) + ';end';
   }
 
   function setLinks(anchor, uri) {
@@ -294,6 +295,15 @@
   var openApp = $('openApp');
   openApp.textContent = mainLabel;
   setLinks(openApp, mainUri);
+
+  // 앱이 열리지 않고 fallback(#open-failed)으로 돌아왔거나 인앱 브라우저에서 막혔을 때 바로 안내
+  if (window.location.hash === '#open-failed') {
+    toast('앱을 열지 못했어요. v2.1.1 설치 여부와 기본 브라우저(Chrome) 열기를 확인해 주세요!');
+    var descEl = $('inviteDesc');
+    if (descEl) {
+      descEl.textContent = '앱이 바로 안 열리면 ① 브레인배틀이 최신 v2.1.1인지 확인하시고 ② 오른쪽 위 [⋮] → [다른 브라우저로 열기(Chrome)]를 눌러 보세요. ③ 아래 [코드 복사]로도 바로 친구 신청할 수 있어요!';
+    }
+  }
 
   var altScheme = $('altScheme');
   altScheme.setAttribute('href', mainUri);
@@ -344,20 +354,18 @@
     toast(ok ? '📋 코드가 복사됐어요! (' + value + ')' : '📋 코드: ' + value);
   });
 
-  // 페이지가 열리면 앱 열기를 한 번만 조용히 시도한다.
-  // 앱이 없거나 사용자가 취소해도 이 초대 카드는 그대로 화면에 남는다.
-  window.addEventListener('load', function () {
+  // 페이지가 열릴 때 숨은 iframe은 최신 Android WebView에서 차단되므로 자동 호출을 빼고,
+  // 버튼 클릭 시에도 1.2초 내 앱으로 전환되지 않으면 바로 원인 안내 토스트를 띄운다.
+  openApp.addEventListener('click', function () {
+    var wentBg = false;
+    var onVis = function () { if (document.hidden) wentBg = true; };
+    document.addEventListener('visibilitychange', onVis);
     setTimeout(function () {
-      try {
-        var frame = document.createElement('iframe');
-        frame.style.display = 'none';
-        frame.src = mainUri;
-        document.body.appendChild(frame);
-        setTimeout(function () {
-          if (frame.parentNode) frame.parentNode.removeChild(frame);
-        }, 1800);
-      } catch (e) {}
-    }, 350);
+      document.removeEventListener('visibilitychange', onVis);
+      if (!wentBg && !document.hidden) {
+        toast('앱이 안 열렸다면 우측 상단 [⋮] → [Chrome으로 열기] 또는 [코드 복사]를 써 보세요!');
+      }
+    }, 1200);
   });
 })();
 </script>
