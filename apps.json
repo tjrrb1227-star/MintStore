@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-01T12:08:55+09:00",
+  "updatedAt": "2027-01-01T12:10:09+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -9,22 +9,22 @@
       "category": "학습 · 게임",
       "iconEmoji": "🗣️",
       "color": "#2563EB",
-      "versionName": "1.1.1",
-      "versionCode": 5,
+      "versionName": "1.2.0",
+      "versionCode": 6,
       "summary": "친구와 실시간 영어·일본어 퀴즈 대전 + 말하기 연습 (광고 없음)",
-      "changelog": "v1.1.1 — 방장 로비 화면에 친구 입장·준비 완료가 안 뜨던 버그 수정(대전 시작 가능), 실시간 방 상태 시그니처 통합, 앱 아이콘을 로열 블루→인디고 그라데이션 전용 디자인으로 변경",
+      "changelog": "v1.2.0 — 일본어 한자 요미(히라가나)·로마자·한글 발음 표기와 영어 한글 발음 표기 추가, 프로필→설정에 발음 표기 ON/OFF 스위치 추가",
       "changes": [
         {
-          "type": "bugfix",
-          "text": "방장 화면에 친구 입장·준비 완료가 안 뜨던 버그 수정 (대전 시작 가능)"
+          "type": "feature",
+          "text": "일본어 한자 요미(히라가나)·로마자·한글 발음 표기 추가"
         },
         {
-          "type": "improve",
-          "text": "실시간 방 상태 시그니처 통합으로 중복 화면 갱신 방지"
+          "type": "feature",
+          "text": "영어 학습·대전에 한글 발음 표기 추가"
         },
         {
-          "type": "improve",
-          "text": "앱 아이콘을 로열 블루→인디고 그라데이션 전용 디자인으로 변경"
+          "type": "feature",
+          "text": "프로필→설정에 발음 표기 ON/OFF 스위치 추가"
         }
       ],
       "screenshots": [
@@ -32,9 +32,9 @@
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/2.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/lingobattle/3.png"
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.1.1/LingoBattle-v1.1.1.apk",
-      "sha256": "d869fb026014b4ac1df7d75c309893be647f4a4d166fde642464967ff734e1d5",
-      "sizeBytes": 2651629,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/lingobattle-v1.2.0/LingoBattle-v1.2.0.apk",
+      "sha256": "55236d34c374f277e1ca6158b306f45a211ade5f953296aeea8462910ae4933d",
+      "sizeBytes": 2687362,
       "updatedAt": "2027-01-01"
     },
     {
