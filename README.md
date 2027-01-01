@@ -16,7 +16,7 @@
 | 🧠 브레인배틀 | `kr.co.lingobattle.app` | v2.1.1 (코드 11) | `lingobattle-v2.1.1` | `BrainBattle-v2.1.1.apk` |
 | 📻 버즈 무전기 | `kr.co.budswalkie.app` | v1.3.1 (코드 5) | `budswalkie-v1.3.1` | `BudsWalkie-v1.3.1.apk` |
 | 🔇 스마트 무음벨소리 | `kr.co.smartmute.app` | v1.2.1 (코드 4) | `smartmute-v1.2.1` | `SmartMute-v1.2.1.apk` |
-| 📡 카링크 미러 | `kr.co.carlink.app` | v1.0.0 (코드 1) | `carlink-v1.0.0` | `CarLinkMirror-v1.0.0.apk` |
+| 📡 카링크 미러 | `kr.co.carlink.app` | v1.0.1 (코드 2) | `carlink-v1.0.1` | `CarLinkMirror-v1.0.1.apk` |
 
 > 정확한 최신 버전·해시는 항상 [`apps.json`](./apps.json)이 기준입니다.
 >
