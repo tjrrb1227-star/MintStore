@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-01T11:28:28+09:00",
+  "updatedAt": "2027-01-01T11:28:40+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -60,33 +60,21 @@
       "packageName": "kr.co.smartmute.app",
       "category": "생활 · 유틸리티",
       "iconEmoji": "🔇",
-      "color": "#8B5CF6",
-      "versionName": "1.2.0",
-      "versionCode": 3,
+      "color": "#7C3AED",
+      "versionName": "1.2.1",
+      "versionCode": 4,
       "summary": "정해진 시간에 자동 무음, 지정 연락처는 무음이어도 통화 동안 벨소리가 울리게 (광고 없음)",
-      "changelog": "v1.2.0 — 무음 모드에서도 지정 연락처 통화는 일반 모드·최대 벨소리로 울림, 포그라운드 서비스로 벨 모드 유지",
+      "changelog": "v1.2.1 — 앱 아이콘을 딥 퍼플→바이올렛 그라데이션(화이트 벨+음소거 슬래시) 전용 디자인으로 변경",
       "changes": [
         {
-          "type": "feature",
-          "text": "지정 연락처는 무음 모드에서도 통화 동안 일반 모드·최대 벨소리로 울림 (CallScreeningService)"
-        },
-        {
-          "type": "feature",
-          "text": "예약 자동 무음(기본 22:00~07:00) + 종료 시 원래 벨 모드 복원, 부팅 시 자동 재등록"
-        },
-        {
-          "type": "feature",
-          "text": "번호 표시 제한·해외(+·00)·070 전화는 벨소리만 끄고, 차단 번호는 거절, 신뢰 번호는 통과"
-        },
-        {
           "type": "improve",
-          "text": "포그라운드 서비스로 벨 모드를 안정적으로 유지"
+          "text": "앱 아이콘을 딥 퍼플 전용 디자인으로 변경"
         }
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/smartmute-v1.2.0/SmartMute-v1.2.0.apk",
-      "sha256": "06268d970ea4a773e2a0f858de682c5839e8b978e8134573cec69ebbe5f8cab1",
-      "sizeBytes": 2472970,
-      "updatedAt": "2026-12-25"
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/smartmute-v1.2.1/SmartMute-v1.2.1.apk",
+      "sha256": "952df003f102b33b329ac4cc4d8c63d20018fac3b07ee83307dac59d969ac0a0",
+      "sizeBytes": 2478653,
+      "updatedAt": "2027-01-01"
     },
     {
       "id": "mintstore",
