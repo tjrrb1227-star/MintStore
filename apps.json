@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-01T11:49:45+09:00",
+  "updatedAt": "2027-01-01T12:08:55+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -98,18 +98,22 @@
       "category": "도구 · 스토어",
       "iconEmoji": "🛍️",
       "color": "#E11D48",
-      "versionName": "1.1.1",
-      "versionCode": 4,
+      "versionName": "1.2.0",
+      "versionCode": 5,
       "summary": "우리 앱 전용 스토어 — 새 버전 확인·다운로드·업데이트를 한 곳에서 (광고·결제·추적 없음)",
-      "changelog": "v1.1.1 — 앱 카드·상세 화면에 [공유] 버튼 추가(안드로이드 시스템 공유 시트로 카톡·문자 전송), 민트 스토어 전체 공유하기 버튼 추가(홈 하단·설정)",
+      "changelog": "v1.2.0 — 구글 플레이 스토어 스타일 앱 상세 화면(미리보기 이미지 가로 갤러리·확대 보기) 추가, 4개 앱 전용 미리보기 이미지 12장 수록, 웹 스토어 미리보기 가로 스크롤 지원",
       "changes": [
         {
           "type": "feature",
-          "text": "앱 카드·상세 화면에 [공유] 버튼 추가 (카톡·문자로 바로 전송)"
+          "text": "구글 플레이 스토어 스타일 앱 상세 화면 추가 (미리보기 이미지 가로 갤러리·확대 보기)"
         },
         {
           "type": "feature",
-          "text": "민트 스토어 전체 공유하기 버튼 추가"
+          "text": "4개 앱 전용 미리보기 이미지 12장 수록 (개인정보 없는 깔끔한 안내 목업)"
+        },
+        {
+          "type": "improve",
+          "text": "웹 스토어에서도 앱 미리보기 이미지 가로 스크롤 지원"
         }
       ],
       "screenshots": [
@@ -117,9 +121,9 @@
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/mintstore/2.png",
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/mintstore/3.png"
       ],
-      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/mintstore-v1.1.1/MintStore-v1.1.1.apk",
-      "sha256": "ab365920de21a6aab213f10c7199af3ea004381c09908f172a71f04a0df8557e",
-      "sizeBytes": 2554129,
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/mintstore-v1.2.0/MintStore-v1.2.0.apk",
+      "sha256": "6cbc7d6c045c47e8ff9edc2c21f2c9f2f4491c9cf5fd7dc7c92ec1b25982d566",
+      "sizeBytes": 2588765,
       "updatedAt": "2027-01-01"
     }
   ]
