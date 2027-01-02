@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-02T11:14:30+09:00",
+  "updatedAt": "2027-01-02T11:16:49+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -216,8 +216,8 @@
         "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/cardash/3.png"
       ],
       "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/cardash-v1.0.0/CarDash-v1.0.0.apk",
-      "sha256": "e82a200abcb8a0fbf10a1374953fcdb23667c7c27d7f842b359b9d54d8ae4ab4",
-      "sizeBytes": 2504485,
+      "sha256": "21c324d79fac0cbd35331a367249fa1c0cd94045f1aad2f725ffadf30f46319e",
+      "sizeBytes": 2504489,
       "updatedAt": "2027-01-02"
     }
   ]
