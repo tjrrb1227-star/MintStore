@@ -1,6 +1,6 @@
 {
   "storeVersion": 1,
-  "updatedAt": "2027-01-02T03:27:24+09:00",
+  "updatedAt": "2027-01-02T11:14:30+09:00",
   "apps": [
     {
       "id": "lingobattle",
@@ -171,6 +171,53 @@
       "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/carlink-v1.1.0/CarLinkMirror-v1.1.0.apk",
       "sha256": "efa2d1f6e2434a0274cbd860893b4838ec1843d4694666ce8eba3295238f966e",
       "sizeBytes": 2611020,
+      "updatedAt": "2027-01-02"
+    },
+    {
+      "id": "cardash",
+      "name": "카대시",
+      "packageName": "kr.co.cardash.app",
+      "category": "자동차 · 유틸리티",
+      "iconEmoji": "🚘",
+      "color": "#D97706",
+      "versionName": "1.0.0",
+      "versionCode": 1,
+      "summary": "폰 한 대로 쓰는 카플레이 스타일 운전 대시보드 — 시계·배터리·GPS 속도계·미디어 키·내비/음악/전화 큰 버튼·단축 다이얼 4명 (광고·결제·추적 없음)",
+      "changelog": "v1.0.0 — 첫 버전: 큰 시계·날짜·배터리(충전 표시), GPS 속도계(km/h·탭 시 권한 요청), 가로/세로 반응형+🔄 회전 전환, 야간 딤 오버레이 슬라이더, ⏮⏯⏭ 미디어 제어, 내비·음악·전화 원탭 큰 버튼 10개(미설치 시 플레이스토어 안내), 자주 거는 전화 4명(ACTION_PICK·ACTION_DIAL), CrashGuard. 광고·결제·추적·인터넷 권한 없음.",
+      "changes": [
+        {
+          "type": "feature",
+          "text": "🚘 단독 실행형 카플레이 스타일 운전 대시보드 — 큰 실시간 시계·날짜·배터리(⚡ 충전 표시)와 화면 꺼짐 방지"
+        },
+        {
+          "type": "feature",
+          "text": "🛰 GPS 속도계(km/h) — 카드를 탭할 때만 위치 권한을 묻고, 미허용이어도 다른 기능은 그대로 동작"
+        },
+        {
+          "type": "feature",
+          "text": "🧭 내비·음악·전화 큰 버튼 10개 원탭 실행 — 티맵·카카오내비·네이버지도·구글지도·유튜브뮤직·멜론·스포티파이·카링크 미러·전화·메시지 (미설치 앱은 플레이스토어 안내)"
+        },
+        {
+          "type": "feature",
+          "text": "⏮⏯⏭ 시스템 미디어 키로 재생 중인 음악 제어 · 📞 자주 거는 전화 4명(연락처 선택기로 추가, READ_CONTACTS 권한 없음)"
+        },
+        {
+          "type": "feature",
+          "text": "🔄 자동/가로 고정/세로 고정 회전 버튼 · 🌙 야간 딤 슬라이더(검은 오버레이, WRITE_SETTINGS 불필요)"
+        },
+        {
+          "type": "improve",
+          "text": "광고·결제·추적 없음 · INTERNET 권한도 없음 — 권한은 위치 2개(속도계)와 진동 1개뿐"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/cardash/1.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/cardash/2.png",
+        "https://raw.githubusercontent.com/tjrrb1227-star/MintStore/main/assets/screenshots/cardash/3.png"
+      ],
+      "apkUrl": "https://github.com/tjrrb1227-star/MintStore/releases/download/cardash-v1.0.0/CarDash-v1.0.0.apk",
+      "sha256": "e82a200abcb8a0fbf10a1374953fcdb23667c7c27d7f842b359b9d54d8ae4ab4",
+      "sizeBytes": 2504485,
       "updatedAt": "2027-01-02"
     }
   ]
